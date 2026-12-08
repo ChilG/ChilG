@@ -23,7 +23,7 @@
 
 ## Tech stack
 
-- **Web, mobile & desktop** - React, Next.js, Tailwind CSS, shadcn/ui, React Native, Expo, Tauri, Electron
-- **Backend & real-time** - TypeScript, JavaScript, Node.js, NestJS, Express, Rust, tRPC, WebSocket, Zod
-- **Data** - PostgreSQL, MySQL, MongoDB, SQLite, Redis, Prisma, Supabase
-- **Infrastructure** - Docker, Kubernetes, NGINX, AWS, Google Cloud, Uptime Kuma
+- **Web, mobile & desktop** - [React](https://react.dev/), [Next.js](https://nextjs.org/), [Tailwind CSS](https://tailwindcss.com/), [shadcn/ui](https://ui.shadcn.com/), [React Native](https://reactnative.dev/), [Expo](https://expo.dev/), [Tauri](https://tauri.app/), [Electron](https://www.electronjs.org/)
+- **Backend & real-time** - [TypeScript](https://www.typescriptlang.org/), [JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript), [Node.js](https://nodejs.org/en), [NestJS](https://nestjs.com/), [Express](https://expressjs.com/), [Rust](https://rust-lang.org/), [tRPC](https://trpc.io/), [WebSocket](https://developer.mozilla.org/en-US/docs/Web/API/WebSocket), [Zod](https://zod.dev/)
+- **Data** - [PostgreSQL](https://www.postgresql.org/), [MySQL](https://www.mysql.com/), [MongoDB](https://www.mongodb.com/), [SQLite](https://sqlite.org/), [Redis](https://redis.io/), [Prisma](https://www.prisma.io/docs), [Supabase](https://supabase.com/)
+- **Infrastructure** - [Docker](https://docs.docker.com/), [Kubernetes](https://kubernetes.io/), [NGINX](https://nginx.org/), [AWS](https://aws.amazon.com/), [Google Cloud](https://cloud.google.com/), [Uptime Kuma](https://github.com/louislam/uptime-kuma)
